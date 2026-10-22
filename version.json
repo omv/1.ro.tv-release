@@ -1,9 +1,9 @@
 {
-  "versionCode": 13,
-  "versionName": "2.3",
+  "versionCode": 14,
+  "versionName": "2.4",
   "apkUrl": "https://github.com/omv/1.ro.tv-release/raw/main/unu.ro.tv-release.apk",
-  "releaseNotes": "Version 2.3: Stability updates",
+  "releaseNotes": "Adaugare Sursa 4",
   "forceUpdate": false,
-  "sourcesVersion": 4,
+  "sourcesVersion": 6,
   "sourcesUrl": "https://github.com/omv/1.ro.tv-release/raw/main/ce.ke"
 }
