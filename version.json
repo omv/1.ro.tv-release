@@ -1,9 +1,11 @@
 {
-  "versionCode": 14,
-  "versionName": "2.4",
+  "versionCode": 15,
+  "versionName": "3.0",
   "apkUrl": "https://github.com/omv/1.ro.tv-release/raw/main/unu.ro.tv-release.apk",
-  "releaseNotes": "Adaugare Sursa 4",
+  "releaseNotes": "Multiple bug fixes. Updates on sources/addons area",
   "forceUpdate": false,
   "sourcesVersion": 6,
-  "sourcesUrl": "https://github.com/omv/1.ro.tv-release/raw/main/ce.ke"
+  "sourcesUrl": "https://github.com/omv/1.ro.tv-release/raw/main/ce.ke",
+  "addonsVersion": 1,
+  "addonsUrl": "https://github.com/omv/1.ro.tv-release/raw/main/ca.ke"
 }
