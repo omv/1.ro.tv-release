@@ -1,8 +1,8 @@
 {
-  "versionCode": 15,
-  "versionName": "3.0",
+  "versionCode": 16,
+  "versionName": "3.1",
   "apkUrl": "https://github.com/omv/1.ro.tv-release/raw/main/unu.ro.tv-release.apk",
-  "releaseNotes": "Multiple bug fixes. Updates on sources/addons area",
+  "releaseNotes": "Fix TV cold-start/standby auto-close, fix automatic addons sync & CDN cache-busting, remove unwanted permission screen redirect on autostart toggle",
   "forceUpdate": false,
   "sourcesVersion": 6,
   "sourcesUrl": "https://github.com/omv/1.ro.tv-release/raw/main/ce.ke",
